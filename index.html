@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aimtah — Твой лучший 3D аим-тренер</title>
+    <style>
+        /* Сброс стилей */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: #0A0A0A;
+            background-image: radial-gradient(circle at 50% -20%, #1A1A1A 0%, #0A0A0A 80%);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Главный блок с логотипом */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 60px;
+            margin-top: 40px;
+        }
+
+        .logo {
+            font-size: 80px;
+            font-weight: 300;
+            letter-spacing: 10px;
+            margin-bottom: 10px;
+            color: #FFFFFF;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.8); /* Сделал текст чуть ярче */
+            font-size: 20px; /* Увеличил размер */
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+            font-weight: 500;
+        }
+
+        .btn {
+            background: #FFFFFF;
+            color: #000000;
+            padding: 16px 50px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 20px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background: #00FFCC;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 255, 204, 0.3);
+        }
+
+        /* Блок с преимуществами */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 255, 204, 0.5); /* Неоновая рамка при наведении */
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #FFFFFF;
+        }
+
+        .feature-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.5;
+        }
+
+        .footer {
+            margin-top: auto;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.3);
+            text-align: center;
+            padding-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Главный блок -->
+    <div class="hero">
+        <div class="logo">aimtah</div>
+        <div class="subtitle">Твой лучший 3D аим-тренер</div>
+        <!-- Кнопка скачивания -->
+        <a href="aimtah.exe" class="btn" download>Скачать для ПК</a>
+    </div>
+
+    <!-- Блок преимуществ -->
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <div class="feature-title">5 режимов тренировки</div>
+            <div class="feature-desc">Gridshot, Flick, Tracking, Precision и Reaction. Прокачай каждый аспект своего прицела.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🔫</div>
+            <div class="feature-title">Кастомизация оружия</div>
+            <div class="feature-desc">Зарабатывай кристаллы в игре и открывай разные скины для своего оружия.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <div class="feature-title">Статистика и ранги</div>
+            <div class="feature-desc">Отслеживай свой прогресс, бей рекорды и поднимайся от Бронзы до Алмаза.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <div class="feature-title">Стильный интерфейс</div>
+            <div class="feature-desc">Минималистичный черно-белый дизайн с эффектом стекла и настраиваемым неоновым акцентом.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <div class="feature-title">Еженедельные задания</div>
+            <div class="feature-desc">Выполняй испытания каждую неделю, чтобы получить больше кристаллов на новые покупки.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🆓</div>
+            <div class="feature-title">Полностью бесплатно</div>
+            <div class="feature-desc">Никаких донатов и скрытых платежей. Просто скачай и играй.</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        aimtah © 2026 • Версия 0.1.0
+    </div>
+
+</body>
+</html>
